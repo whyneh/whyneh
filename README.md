@@ -9,11 +9,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 August 2025 - To: 20 December 2026
+From: 24 August 2025 - To: 21 December 2026
 
-Total Time: 316 hrs 16 mins
+Total Time: 316 hrs 18 mins
 
-Java                       79 hrs 9 mins         >>>>>>-------------------   25.03 %
+Java                       79 hrs 9 mins         >>>>>>-------------------   25.02 %
 Astro                      44 hrs 10 mins        >>>----------------------   13.97 %
 Other                      27 hrs 39 mins        >>-----------------------   08.75 %
 Go                         27 hrs 29 mins        >>-----------------------   08.69 %
